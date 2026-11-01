@@ -1,0 +1,130 @@
+{
+ "country": {
+  "code": "BR-BA-PAULO-AFONSO",
+  "name": "Paulo Afonso",
+  "slug": "brazil-paulo-afonso-city",
+  "lang": "pt",
+  "tz": "America/Bahia",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Paulo Afonso (SAPL)",
+   "email": "sapl@pauloafonso.ba.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Paulo Afonso, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.pauloafonso.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Paulo Afonso, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.pauloafonso.ba.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-01",
+   "licence": "Texts: Câmara Municipal de Paulo Afonso, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.pauloafonso.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "1 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2020-01446": {
+   "label": "Lei nº 1.446, de 1 de julho de 2020",
+   "title": "Dispõe sobre o Fundo Municipal de Saneamento Básico - FMSB e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-07-01",
+   "published": "2020-07-12",
+   "url": "https://sapl.pauloafonso.ba.leg.br/norma/84",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2020-01446",
+   "short": "Lei 1446/2020",
+   "title": "Lei nº 1.446, de 1 de julho de 2020",
+   "url": "https://sapl.pauloafonso.ba.leg.br/norma/84",
+   "first_law": "lei-2020-01446",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-07-12",
+     "source_url": "https://sapl.pauloafonso.ba.leg.br/media/sapl/public/normajuridica/2020/84/lei_1446.2020_-_fundo_municipal_de_saneamento_basico_-_fmsb.pdf",
+     "sha256": "f23167ae95e0c0e6c0979fd952a8c0a8dcd52731ba503211122effbdade0891c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI MUNICIPAL N.º 1.446, DE 01 DE JULHO DE 2020.\n\"Dispõe sobre o Fundo Municipal de Saneamento Básico - FMSB e dá outras providências.\"\nO Prefeito do Município de Paulo Afonso, Estado da Bahia, no uso de suas atribuições legais que lhe são conferidas pela Lei Orgânica do Município, faço saber que a Câmara Municipal decreta e eu sanciono a seguinte lei,\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Fundo Municipal de Saneamento Básico - FMSB, seguindo as diretrizes estabelecidas pela Lei Federal n° 11.445/07, possuindo natureza contábil-financeira, sem personalidade jurídica e de duração indeterminada, vinculado à Secretaria Municipal de Meio Ambiente.\n§ 1º. O FMSB, de natureza contábil, tem por finalidade geral concentrar recursos para realização de investimentos em Saneamento Básico visando sua disposição universal, integral, igualitária e com modicidade dos custos.\n§ 2º O FMSB tem por finalidade a universalização dos serviços públicos de saneamento básico, em conformidade com o disposto no Plano Municipal de Saneamento Básico - PMSB e planos setoriais deste decorrentes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São finalidades específicas do FMSB:\nI - garantir contrapartida financeira a operações de crédito para financiamento de investimentos em infraestruturas e bens vinculados aos serviços municipais de saneamento básico, incluindo as celebradas com o Banco Nacional de Desenvolvimento Econômico e Social - BNDES, com a Caixa Econômica Federal ou outros agentes financeiros que operem com recursos do Fundo de Garantia por Tempo de Serviço - FGTS;\nEsta edição encontra-se no site oficial deste ente.\nPaulo Afonso Leis\nII - garantir contrapartida a contratos de repasse de recursos objeto de transferências voluntárias da União, do Estado ou de outras fontes não onerosas, destinados a investimentos em ações de saneamento básico no âmbito do Município de Paulo Afonso;\nIII - garantir pagamentos de amortizações, juros e outros encargos financeiros relativos às operações de crédito previstas no inciso I deste parágrafo único;\nIV - cobrir as despesas extraordinárias decorrentes de investimentos emergenciais nos serviços de saneamento básico aprovadas pelo Conselho Gestor do FMSB;\nV - financiar diretamente as ações de investimentos em infraestruturas e outros bens vinculados aos serviços de saneamento básico de titularidade do Município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A fim de desenvolver o PMSB, os órgãos e entidades municipais, dentro de suas atribuições, deverão promover precipuamente as seguintes ações:\nI - Intervenções em áreas de influência ou ocupadas predominantemente por população de baixa renda, visando à regularização urbanística e fundiária de assentamentos precários e de parcelamentos dos solos irregulares, a fim de viabilizar o acesso dos ocupantes aos serviços de saneamento básico;\nII - promover o saneamento básico para populações e localidades de baixa renda, desde que haja viabilidade técnica e econômico-financeira;\nEsta edição encontra-se no site oficial deste ente.\nPaulo Afonso\nIII - concepção e implantação de instrumentos de prevenção, minimização e gerenciamento das enchentes;\nIV- intensificação e modernização dos serviços de drenagem e manejo das águas pluviais, limpeza e fiscalização preventiva das redes pluviais;\nV - drenagem, contenção de encostas e eliminação de riscos de deslizamentos;\nVI - fomento de medidas compensatórias de drenagem urbana;\nVII - operação de estações de tratamento;\nVIII - operação e manutenção de reservatórios públicos de amortecimento;\nIX - Recuperação e melhoramento da malha viária danificada em razão de obras de saneamento básico;\nX - prestação direta ou mediante concessão dos serviços de esgotamento sanitário e fornecimento de água;\nXI - regulação dos serviços concedidos, com ênfase no cumprimento de metas de universalização em todo o território do Município;\nXII - ampliar e aperfeiçoar os métodos e técnicas de coleta de resíduos sólidos, inclusive com programas de coleta seletiva e reciclagem;\nEsta edição encontra-se no site oficial deste ente.\nPaulo Afonso\nXIII - estimular o reuso de água para utilização que não exija padrões de potabilidade;\nXIV - buscar a redução de perdas de água e a ampliação da eficiência dos sistemas de abastecimento de água potável;\nXV - atuação em cooperação ou associação com outros entes da federação ou entidades públicas ou privadas voltadas para as ações de saneamento básico;\nXVI - Ações de reciclagem e reutilização de resíduos sólidos, inclusive por meio de associação ou cooperativas de catadores de materiais recicláveis;\nXVII - promoção da sustentabilidade ambiental e econômica, com responsabilidade social e ações permanentes de educação ambiental.\nXVIII - formação e capacitação de recursos humanos em saneamento básico e educação ambiental;\nXIX - desenvolvimento de sistema de informação municipal em saneamento básico;\nXX - desapropriação de áreas para implantação das ações de responsabilidade do Fundo;\nXXI - outras ações previstas no Plano Municipal de Saneamento Básico.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. O Conselho Gestor do FMSB será composto por três membros de ilibada reputação, sendo um deles seu presidente, todos designados por Decreto Municipal, competindo-lhe:\nEsta edição encontra-se no site oficial deste ente.\nPaulo Afonso\nI - estabelecer e fiscalizar a política de aplicação dos recursos do FMSB, observadas as diretrizes básicas e prioritárias da Política e do Plano Municipal de Saneamento Básico;\nII - aprovar o plano orçamentário e de aplicação anual dos recursos do FMSB, em consonância com a Lei de Diretrizes Orçamentárias de Paulo Afonso;\nIV - aprovar as demonstrações mensais de receitas e despesas do FMSB;\nV - aprovar as contas anuais do FMSB, as quais integrarão as contas gerais do (os) prestador (es) de Serviços;\nVI - deliberar sobre questões relacionadas ao FMSB, em consonância com as normas de gestão financeira e os interesses do Município.\n§ 1º. A administração financeira e contábil do FMSB será exercida pelo Conselho Gestor, ao qual caberá a ordenação das despesas previstas no respectivo plano orçamentário e de aplicação.\n§ 2º. A contabilidade do FMSB será organizada de forma a permitir o seu pleno controle e gestão da sua execução orçamentária.\n§ 3º. Os membros do Conselho Gestor do FMSB não receberão remuneração.\nEsta edição encontra-se no site oficial deste ente.\nPaulo Afonso\n§ 4º. O mandato dos membros do Conselho Gestor do FMSB será de 3 (três) anos, podendo ser reconduzidos uma única vez.\n§ 5º. O Conselho Gestor poderá reunir-se virtualmente, mediante intermediação tecnológica.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O FMSB terá as seguintes fontes de receita, dentre outras que, por pertinência temática e em conformidade com esta Lei, possam lhe ser destinadas:\nI - dotação orçamentária que lhe for destinada pela Lei Orçamentária Anual e eventuais créditos adicionais;\nII - pagamento de outorga, royalties ou contraprestação, pela concessão e exploração do serviço de esgotamento sanitário e abastecimento de água em função de convênios, acordos, termos de cooperação, contratos ou outros instrumentos congêneres, ou ainda por determinação legal, dentre outras;\nIII - receitas oriundas de:\na) taxas e preços público oriundos de atividades de saneamento;\nb) atividade de regulação e fiscalização da concessão do serviço público de esgotamento sanitário e de fornecimento de água decorrente de relação contratual, convenial ou taxas;\nc) multas e dos respectivos acréscimos legais decorrentes do exercício do poder de polícia ou de relação contratual;\nIV - parcela de tarifas pela prestação de esgotamento sanitário, fornecimento de água ou coleta de lixo, quando Esta edição encontra-se no site oficial deste ente.\nPaulo Afonso prestados pela municipalidade, diretamente ou por seus órgãos ou entidades;\nV - doações, auxílios, subvenções, financiamentos e outras contribuições de pessoas físicas ou jurídicas, bem como de entidades e organizações, públicas ou privadas, nacionais ou estrangeiras, transferências e participações em convênios e ajustes;\nVI - rendimento das aplicações financeiras de seus recursos;\nVII - bens móveis e imóveis recebidos em doação de pessoas físicas ou jurídicas, públicas ou privadas;\nVIII - outras receitas que lhe forem destinadas.\n§ 1º Todos os bens, materiais e equipamentos adquiridos com recursos do Fundo Municipal de Saneamento Básico integrarão o patrimônio do Município, podendo ser, mediante convênio, cedidos, para a execução dos projetos aprovados.\n§ 2º. Os recursos do FMSB serão depositados em conta específica, aberta em instituição financeira autorizada a funcionar pelo Banco Central do Brasil.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O saldo positivo do FMSB, apurado em balanço, será transferido para o exercício seguinte, a seu crédito.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O orçamento e a contabilidade do FMSB obedecerão as normas estabelecidas na Lei Federal nº 4.320, de 17 de março de 1964, que \"estatui Normas Gerais de Direito Financeiro para elaboração e controle dos orçamentos e balanços da União, dos Estados, dos Municípios e do Distrito Federal\", e na Lei Complementar Federal nº 101, de 4 de maio de 2000, que Esta edição encontra-se no site oficial deste ente.\nPaulo Afonso \"estabelece normas de finanças públicas voltadas para a responsabilidade na gestão fiscal e dá outras providências\", bem como as instruções normativas do Tribunal de Contas do Estado da Bahia e as estabelecidas pelo Orçamento Geral do Município.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º As empresas ou instituições doadoras de recursos sem encargos para o FMSB, observadas todas as exigências regulamentares e a juízo exclusivo de conveniência e oportunidade do Poder Executivo, poderão ter seus nomes ou marcas veiculados em propaganda institucional do Município.\nParágrafo único. A contabilidade do Fundo Municipal de Saneamento Básico será encaminhada anualmente para o Conselho Municipal de Meio Ambiente.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Ressalvado o disposto no § 2º do art. 1º desta Lei, fica vedada a utilização de recursos do FMSB para:\nI - pagamento de despesas correntes ou cobertura de déficits orçamentários resultantes das mesmas, pelo prestador de serviços ou por quaisquer órgãos e entidades do Município;\nII - execução de obras e outras intervenções urbanas integradas ou que afetem ou interfiram nos sistemas de saneamento básico, em montante superior à participação proporcional destes serviços nos respectivos investimentos.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10º",
+       "kind": "article",
+       "text": "Art. 10º O orçamento do FMSB integrará o orçamento do Município.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11º",
+       "kind": "article",
+       "text": "Art. 11º Esta Lei entra em vigor na data de sua publicação.\nEsta edição encontra-se no site oficial deste ente.\nPaulo Afonso Paulo Afonso - BA, 01 de julho de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.446, de 1 de julho de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

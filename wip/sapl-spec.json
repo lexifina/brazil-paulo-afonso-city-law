@@ -1,0 +1,11 @@
+{
+ "folder": "brazil-paulo-afonso-city-law",
+ "host": "sapl.pauloafonso.ba.leg.br",
+ "city": "Paulo Afonso",
+ "uf": "BA",
+ "code": "BR-BA-PAULO-AFONSO",
+ "slug": "brazil-paulo-afonso-city",
+ "tz": "America/Bahia",
+ "email_domain": "pauloafonso.ba.leg.br",
+ "laws": true
+}
