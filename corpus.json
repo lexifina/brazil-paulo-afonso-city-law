@@ -1,0 +1,21 @@
+{
+ "corpus": "br/bahia/paulo-afonso/acts",
+ "path": "brazil/bahia/paulo-afonso/acts",
+ "acts": 4,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de Paulo Afonso (SAPL)",
+ "name": "Paulo Afonso",
+ "code": "BR-BA-PAULO-AFONSO",
+ "language": "pt",
+ "coverage": "4 acts, 4 dated versions from 2017-10-17 to 2020-07-12; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2017-10-17",
+ "record_to": "2026-11-02",
+ "checked_on": "2026-11-02",
+ "record_note": "Publisher: Câmara Municipal de Paulo Afonso (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
